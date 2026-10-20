@@ -33,3 +33,10 @@ node_modules/
 courseware/slide_map.json
 courseware/technical-anchor-inventory.json
 courseware/*.toc.json
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
